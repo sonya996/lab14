@@ -1,0 +1,33 @@
+# Data
+data/*.csv
+data/processed/*.jsonl
+data/index_*.txt
+
+# Build files
+*.o
+*.exe
+app
+test_avl
+test_rb
+test_btree
+test_index
+test_search
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# UV / build
+.dist/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
